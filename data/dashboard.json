@@ -1,40 +1,40 @@
 {
-  "lastUpdated": "2026-11-28T03:42:18.798444+00:00",
+  "lastUpdated": "2026-12-01T10:22:33.080687+00:00",
   "prices": {
     "gold": {
-      "value": 3668.5,
-      "change1d": 132.7,
-      "changePct1d": 3.75
+      "value": 3676.60009765625,
+      "change1d": 10.8,
+      "changePct1d": 0.29
     },
     "dxy": {
-      "value": 123.5978,
-      "change1d": 0.07
+      "value": 123.9881,
+      "change1d": -0.12
     }
   },
   "coreFactors": {
     "realYield": {
-      "current": 2.73,
-      "ma20": 2.745,
-      "ma60": 2.7212,
+      "current": 2.79,
+      "ma20": 2.751,
+      "ma60": 2.727,
       "trend": "rising"
     },
     "dollarIndex": {
-      "current": 123.5978,
-      "roc20d": 1.85,
+      "current": 123.9881,
+      "roc20d": 1.76,
       "trend": "rising"
     },
     "inflation": {
       "breakeven": 2.15,
       "coreCpiYoY": 2.87,
       "corePceYoY": 3.26,
-      "fwdInflation5y5y": 2.14
+      "fwdInflation5y5y": 2.13
     },
     "fedBalance": {
       "current": 6732044.0,
       "weekOverWeekPct": -0.1396
     },
     "vix": {
-      "current": 26.8
+      "current": 23.81
     },
     "fedFunds": {
       "current": 3.88
@@ -50,34 +50,24 @@
       {
         "title": "COT投机净多头低位（<20百分位）",
         "strength": 3,
-        "detail": "净多头:166132 百分位:16%，空头极端有反弹机会"
-      },
-      {
-        "title": "实际利率-金价背离（超卖）",
-        "strength": 3,
-        "detail": "背离Z-Score: -1.77，金价相对实际利率偏低"
-      },
-      {
-        "title": "GLD ETF资金大幅流入",
-        "strength": 2,
-        "detail": "5日成交额变化: +20.4%，机构加仓"
+        "detail": "净多头:157349 百分位:4%，空头极端有反弹机会"
       }
     ],
     "bearish": [
       {
         "title": "50/200日均线死叉",
         "strength": 5,
-        "detail": "MA50($4050) < MA200($4416)"
+        "detail": "MA50($4020) < MA200($4402)"
       },
       {
         "title": "实际利率高位且上行",
         "strength": 4,
-        "detail": "10Y TIPS: 2.73%，高实际利率压制黄金"
+        "detail": "10Y TIPS: 2.79%，高实际利率压制黄金"
       },
       {
         "title": "金价跌破200日均线",
         "strength": 4,
-        "detail": "金价 $3668 < MA200 $4416"
+        "detail": "金价 $3677 < MA200 $4402"
       },
       {
         "title": "美联储缩表（QT 加速）",
@@ -85,25 +75,30 @@
         "detail": "美联储总资产周环比: -0.14%"
       },
       {
+        "title": "GLD ETF资金大幅流出",
+        "strength": 2,
+        "detail": "5日成交额变化: -18.7%，机构减仓"
+      },
+      {
         "title": "金银比极端偏高 (>80)",
         "strength": 2,
-        "detail": "当前金银比: 83.9，历史极端偏高，均值回归风险——白银可能补涨或金价回调"
+        "detail": "当前金银比: 83.1，历史极端偏高，均值回归风险——白银可能补涨或金价回调"
       }
     ]
   },
   "overallSignal": {
     "direction": "bearish",
     "label": "看空",
-    "bullScore": 11,
-    "bearScore": 18
+    "bullScore": 6,
+    "bearScore": 20
   },
   "sentiment": {
-    "score": 40.8,
-    "label": "中性",
+    "score": 26.3,
+    "label": "恐惧",
     "components": {
       "vix": {
-        "value": 26.8,
-        "score": 44.0
+        "value": 23.81,
+        "score": 54.0
       },
       "realYield": {
         "trend": "rising",
@@ -111,22 +106,22 @@
         "score": 46.0
       },
       "dxy": {
-        "roc20d": 1.85,
-        "score": 19.2
+        "roc20d": 1.76,
+        "score": 20.7
       },
       "technicals": {
         "score": 15
       },
       "cot": {
-        "score": 15.9,
-        "specNetLong": 166132,
-        "percentile": 15.9,
-        "date": "2026-11-17"
+        "score": 3.9,
+        "specNetLong": 157349,
+        "percentile": 3.9,
+        "date": "2026-11-24"
       },
       "etfFlow": {
-        "score": 100,
+        "score": 3.3,
         "totalAssetsBln": 131.01,
-        "flow5dPct": 20.36
+        "flow5dPct": -18.69
       }
     }
   },
@@ -137,7 +132,7 @@
     },
     {
       "axis": "美元强弱",
-      "value": 1.9
+      "value": 2.1
     },
     {
       "axis": "通胀预期",
@@ -149,15 +144,15 @@
     },
     {
       "axis": "避险需求",
-      "value": 5.6
+      "value": 4.6
     },
     {
       "axis": "资金流入",
-      "value": 5.0
+      "value": 0.4
     }
   ],
   "volatility": {
-    "current20d": 36.91,
+    "current20d": 33.79,
     "level": "high"
   },
   "riskMatrix": {
@@ -213,7 +208,7 @@
     },
     "miners": {
       "risk": "high",
-      "score": 85,
+      "score": 75,
       "keyFactors": [
         "金价趋势",
         "股市环境",
@@ -221,7 +216,6 @@
         "美元"
       ],
       "riskSignals": [
-        "股市恐慌拖累矿业股",
         "金价技术面走弱"
       ],
       "oppSignals": [
@@ -236,16 +230,16 @@
       "confidence": "高",
       "factors": [
         "MA交叉: 死叉",
-        "RSI(14): 30.6",
+        "RSI(14): 31.0",
         "金价<200日均线"
       ],
       "support": [
-        3736.0,
-        4006.0
+        3676.0,
+        3962.0
       ],
       "resistance": [
-        4303.0,
-        4407.0
+        4206.0,
+        4389.0
       ],
       "summary": "技术面偏空，短期需谨慎"
     },
@@ -254,8 +248,8 @@
       "confidence": "高",
       "factors": [
         "实际利率趋势: 上行",
-        "美元20日动量: 1.9%",
-        "收益率曲线: 0.25% "
+        "美元20日动量: 1.8%",
+        "收益率曲线: 0.19% "
       ],
       "summary": "利率美元双压，中期承压"
     },
@@ -264,49 +258,37 @@
       "confidence": "中",
       "factors": [
         "核心PCE同比: 3.3%",
-        "5Y5Y远期通胀预期: 2.14%",
+        "5Y5Y远期通胀预期: 2.13%",
         "央行年购金: 1021吨 (stable)"
       ],
       "summary": "通胀与购金支撑长期看多"
     }
   },
   "technicals": {
-    "ma50": 4049.78,
-    "ma200": 4415.82,
-    "rsi14": 30.6,
+    "ma50": 4019.87,
+    "ma200": 4402.42,
+    "rsi14": 31.0,
     "support": [
-      3736.0,
-      4006.0
+      3676.0,
+      3962.0
     ],
     "resistance": [
-      4303.0,
-      4407.0
+      4206.0,
+      4389.0
     ],
     "maCrossover": "death"
   },
   "divergence": {
-    "zScore": -1.77,
-    "signal": "oversold"
+    "zScore": -1.24,
+    "signal": "neutral"
   },
   "silverGoldRatio": {
-    "current": 83.94,
-    "silver_price": 43.70199966430664,
-    "gold_price": 3668.5,
+    "current": 83.11,
+    "silver_price": 44.2400016784668,
+    "gold_price": 3676.60009765625,
     "signal": "extreme_high",
-    "percentile": 46.2,
+    "percentile": 43.4,
     "history": [
-      {
-        "date": "2023-11-29",
-        "value": 81.65
-      },
-      {
-        "date": "2023-11-30",
-        "value": 80.58
-      },
-      {
-        "date": "2023-12-01",
-        "value": 81.95
-      },
       {
         "date": "2023-12-04",
         "value": 83.17
@@ -3309,32 +3291,32 @@
       },
       {
         "date": "2026-11-27",
-        "value": 83.94
+        "value": 84.31
+      },
+      {
+        "date": "2026-11-30",
+        "value": 85.41
+      },
+      {
+        "date": "2026-12-01",
+        "value": 83.11
       }
     ]
   },
   "gdx": {
-    "current": 79.18000030517578,
-    "changePct1d": 7.16,
-    "roc20d": -2.64,
-    "goldGdxRatio": 46.33
+    "current": 77.98999786376953,
+    "changePct1d": -1.5,
+    "roc20d": 1.17,
+    "goldGdxRatio": 47.14
   },
   "yieldCurve": {
-    "current": 0.25,
-    "roc20d": -34.21,
+    "current": 0.19,
+    "roc20d": -48.65,
     "inverted": false,
     "signal": "flattening"
   },
   "history": {
     "gold": [
-      {
-        "date": "2025-06-18",
-        "value": 3408.10009765625
-      },
-      {
-        "date": "2025-06-20",
-        "value": 3385.699951171875
-      },
       {
         "date": "2025-06-23",
         "value": 3395.0
@@ -4785,14 +4767,18 @@
       },
       {
         "date": "2026-11-27",
-        "value": 3668.5
+        "value": 3639.60009765625
+      },
+      {
+        "date": "2026-11-30",
+        "value": 3665.800048828125
+      },
+      {
+        "date": "2026-12-01",
+        "value": 3676.60009765625
       }
     ],
     "realYield": [
-      {
-        "date": "2025-06-11",
-        "value": 2.14
-      },
       {
         "date": "2025-06-12",
         "value": 2.11
@@ -6248,25 +6234,13 @@
       {
         "date": "2026-11-25",
         "value": 2.73
+      },
+      {
+        "date": "2026-11-27",
+        "value": 2.79
       }
     ],
     "dxy": [
-      {
-        "date": "2025-06-06",
-        "value": 121.161
-      },
-      {
-        "date": "2025-06-09",
-        "value": 120.9103
-      },
-      {
-        "date": "2025-06-10",
-        "value": 121.0485
-      },
-      {
-        "date": "2025-06-11",
-        "value": 120.587
-      },
       {
         "date": "2025-06-12",
         "value": 120.1723
@@ -7710,13 +7684,25 @@
       {
         "date": "2026-11-20",
         "value": 123.5978
+      },
+      {
+        "date": "2026-11-23",
+        "value": 124.0404
+      },
+      {
+        "date": "2026-11-24",
+        "value": 123.9998
+      },
+      {
+        "date": "2026-11-25",
+        "value": 124.1034
+      },
+      {
+        "date": "2026-11-27",
+        "value": 123.9881
       }
     ],
     "breakeven": [
-      {
-        "date": "2025-06-12",
-        "value": 2.25
-      },
       {
         "date": "2025-06-13",
         "value": 2.28
@@ -9172,13 +9158,13 @@
       {
         "date": "2026-11-27",
         "value": 2.15
+      },
+      {
+        "date": "2026-11-30",
+        "value": 2.15
       }
     ],
     "fedAssets": [
-      {
-        "date": "2023-11-29",
-        "value": 7796145.0
-      },
       {
         "date": "2023-12-06",
         "value": 7737385.0
@@ -9805,10 +9791,6 @@
       }
     ],
     "vix": [
-      {
-        "date": "2025-07-01",
-        "value": 16.83
-      },
       {
         "date": "2025-07-02",
         "value": 16.64
@@ -11264,17 +11246,13 @@
       {
         "date": "2026-11-26",
         "value": 26.8
+      },
+      {
+        "date": "2026-11-27",
+        "value": 23.81
       }
     ],
     "oil": [
-      {
-        "date": "2025-06-18",
-        "value": 75.13999938964844
-      },
-      {
-        "date": "2025-06-20",
-        "value": 74.93000030517578
-      },
       {
         "date": "2025-06-23",
         "value": 68.51000213623047
@@ -12726,13 +12704,17 @@
       {
         "date": "2026-11-27",
         "value": 83.08000183105469
+      },
+      {
+        "date": "2026-11-30",
+        "value": 82.4000015258789
+      },
+      {
+        "date": "2026-12-01",
+        "value": 83.45999908447266
       }
     ],
     "fwdInflation": [
-      {
-        "date": "2025-06-12",
-        "value": 2.22
-      },
       {
         "date": "2025-06-13",
         "value": 2.25
@@ -14188,13 +14170,13 @@
       {
         "date": "2026-11-27",
         "value": 2.14
+      },
+      {
+        "date": "2026-11-30",
+        "value": 2.13
       }
     ],
     "yieldCurve": [
-      {
-        "date": "2025-06-12",
-        "value": 0.46
-      },
       {
         "date": "2025-06-13",
         "value": 0.45
@@ -15650,17 +15632,13 @@
       {
         "date": "2026-11-27",
         "value": 0.25
+      },
+      {
+        "date": "2026-11-30",
+        "value": 0.19
       }
     ],
     "silver": [
-      {
-        "date": "2025-06-18",
-        "value": 36.86600112915039
-      },
-      {
-        "date": "2025-06-20",
-        "value": 35.97600173950195
-      },
       {
         "date": "2025-06-23",
         "value": 36.15299987792969
@@ -17111,14 +17089,18 @@
       },
       {
         "date": "2026-11-27",
-        "value": 43.70199966430664
+        "value": 43.16699981689453
+      },
+      {
+        "date": "2026-11-30",
+        "value": 42.917999267578125
+      },
+      {
+        "date": "2026-12-01",
+        "value": 44.2400016784668
       }
     ],
     "gdx": [
-      {
-        "date": "2025-06-17",
-        "value": 53.12417221069336
-      },
       {
         "date": "2025-06-18",
         "value": 52.61785125732422
@@ -18574,17 +18556,13 @@
       {
         "date": "2026-11-27",
         "value": 79.18000030517578
+      },
+      {
+        "date": "2026-11-30",
+        "value": 77.98999786376953
       }
     ],
     "silverGoldRatio": [
-      {
-        "date": "2025-06-18",
-        "value": 92.45
-      },
-      {
-        "date": "2025-06-20",
-        "value": 94.11
-      },
       {
         "date": "2025-06-23",
         "value": 93.91
@@ -20035,18 +20013,18 @@
       },
       {
         "date": "2026-11-27",
-        "value": 83.94
+        "value": 84.31
+      },
+      {
+        "date": "2026-11-30",
+        "value": 85.41
+      },
+      {
+        "date": "2026-12-01",
+        "value": 83.11
       }
     ],
     "goldMA50": [
-      {
-        "date": "2025-06-18",
-        "value": 3309.3639990234374
-      },
-      {
-        "date": "2025-06-20",
-        "value": 3317.2739990234377
-      },
       {
         "date": "2025-06-23",
         "value": 3323.5860009765624
@@ -21497,18 +21475,18 @@
       },
       {
         "date": "2026-11-27",
-        "value": 4049.7759814453125
+        "value": 4049.1979833984374
+      },
+      {
+        "date": "2026-11-30",
+        "value": 4034.015986328125
+      },
+      {
+        "date": "2026-12-01",
+        "value": 4019.869990234375
       }
     ],
     "goldMA200": [
-      {
-        "date": "2025-06-18",
-        "value": 2898.370498046875
-      },
-      {
-        "date": "2025-06-20",
-        "value": 2902.683997802734
-      },
       {
         "date": "2025-06-23",
         "value": 2907.0289978027345
@@ -22959,33 +22937,41 @@
       },
       {
         "date": "2026-11-27",
-        "value": 4415.824995117187
+        "value": 4415.680495605468
+      },
+      {
+        "date": "2026-11-30",
+        "value": 4409.26749633789
+      },
+      {
+        "date": "2026-12-01",
+        "value": 4402.418997802734
       }
     ]
   },
   "cot": {
     "current": {
-      "date": "2026-11-17",
-      "openInterest": 407834,
-      "nonCommLong": 210051,
-      "nonCommShort": 43919,
-      "nonCommSpreads": 73515,
-      "commLong": 77005,
-      "commShort": 270755,
-      "specNetLong": 166132,
-      "specNetLongPct": 40.74,
-      "chgOpenInterest": 3109,
-      "chgNonCommLong": -16183,
-      "chgNonCommShort": 7792
+      "date": "2026-11-24",
+      "openInterest": 373563,
+      "nonCommLong": 202707,
+      "nonCommShort": 45358,
+      "nonCommSpreads": 62902,
+      "commLong": 64935,
+      "commShort": 245735,
+      "specNetLong": 157349,
+      "specNetLongPct": 42.12,
+      "chgOpenInterest": -34271,
+      "chgNonCommLong": -7344,
+      "chgNonCommShort": 1439
     },
-    "historyCount": 151,
-    "specNetLongPercentile": 15.9
+    "historyCount": 152,
+    "specNetLongPercentile": 3.9
   },
   "gld": {
     "totalAssetsBln": 131.01,
-    "flow5dPct": 20.36,
-    "navPrice": 317.57724,
-    "volume": 6707565
+    "flow5dPct": -18.69,
+    "navPrice": 334.68298,
+    "volume": 9015901
   },
   "centralBankGold": {
     "latestQuarter": "2025-Q4",
