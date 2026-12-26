@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T02:09:02.508325+00:00",
+  "lastUpdated": "2026-12-26T02:01:19.230647+00:00",
   "prices": {
     "gold": {
       "value": 3646.699951171875,
@@ -70,9 +70,14 @@
         "detail": "金价 $3647 < MA200 $4281"
       },
       {
+        "title": "GLD ETF资金大幅流出",
+        "strength": 2,
+        "detail": "5日成交额变化: -15.1%，机构减仓"
+      },
+      {
         "title": "金银比极端偏高 (>80)",
         "strength": 2,
-        "detail": "当前金银比: 85.3，历史极端偏高，均值回归风险——白银可能补涨或金价回调"
+        "detail": "当前金银比: 86.0，历史极端偏高，均值回归风险——白银可能补涨或金价回调"
       }
     ]
   },
@@ -80,10 +85,10 @@
     "direction": "bearish",
     "label": "看空",
     "bullScore": 6,
-    "bearScore": 15
+    "bearScore": 17
   },
   "sentiment": {
-    "score": 35.4,
+    "score": 33.4,
     "label": "恐惧",
     "components": {
       "vix": {
@@ -109,9 +114,9 @@
         "date": "2026-12-21"
       },
       "etfFlow": {
-        "score": 25.6,
+        "score": 12.2,
         "totalAssetsBln": 121.22,
-        "flow5dPct": -9.76
+        "flow5dPct": -15.11
       }
     }
   },
@@ -138,7 +143,7 @@
     },
     {
       "axis": "资金流入",
-      "value": 2.2
+      "value": 1.7
     }
   ],
   "volatility": {
@@ -274,16 +279,12 @@
     "signal": "neutral"
   },
   "silverGoldRatio": {
-    "current": 85.3,
-    "silver_price": 42.75299835205078,
+    "current": 85.96,
+    "silver_price": 42.42399978637695,
     "gold_price": 3646.699951171875,
     "signal": "extreme_high",
-    "percentile": 54.2,
+    "percentile": 57.7,
     "history": [
-      {
-        "date": "2023-12-26",
-        "value": 85.73
-      },
       {
         "date": "2023-12-27",
         "value": 85.87
@@ -3298,15 +3299,15 @@
       },
       {
         "date": "2026-12-24",
-        "value": 85.3
+        "value": 85.96
       }
     ]
   },
   "gdx": {
-    "current": 77.18000030517578,
-    "changePct1d": 1.49,
-    "roc20d": 9.29,
-    "goldGdxRatio": 47.25
+    "current": 77.72000122070312,
+    "changePct1d": 0.7,
+    "roc20d": 6.3,
+    "goldGdxRatio": 46.92
   },
   "yieldCurve": {
     "current": 0.19,
@@ -17096,14 +17097,10 @@
       },
       {
         "date": "2026-12-24",
-        "value": 42.75299835205078
+        "value": 42.42399978637695
       }
     ],
     "gdx": [
-      {
-        "date": "2025-07-15",
-        "value": 50.71051788330078
-      },
       {
         "date": "2025-07-16",
         "value": 50.9069938659668
@@ -18559,6 +18556,10 @@
       {
         "date": "2026-12-23",
         "value": 77.18000030517578
+      },
+      {
+        "date": "2026-12-24",
+        "value": 77.72000122070312
       }
     ],
     "silverGoldRatio": [
@@ -20020,7 +20021,7 @@
       },
       {
         "date": "2026-12-24",
-        "value": 85.3
+        "value": 85.96
       }
     ],
     "goldMA50": [
@@ -22968,8 +22969,8 @@
   },
   "gld": {
     "totalAssetsBln": 121.22,
-    "flow5dPct": -9.76,
-    "navPrice": 328.05234,
+    "flow5dPct": -15.11,
+    "navPrice": 333.70584,
     "volume": 2932909
   },
   "centralBankGold": {
